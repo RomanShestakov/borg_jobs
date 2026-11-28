@@ -1,0 +1,6 @@
+# Replays the .gxlog journal through LiveEngine to verify bit-exact deterministic state.
+Master: any
+Command: /home/romanshestakov/development/gx/target/release/gx replay --journal /tmp/gx-demo8/${BORG_RUNDATE:-latest}/ticks.gxlog
+DependsOn: gx/backtest/gen_journal
+Host: any
+Timeout: 60

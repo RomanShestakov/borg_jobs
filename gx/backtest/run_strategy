@@ -1,0 +1,6 @@
+# Runs a deterministic strategy backtest over the sequenced .gxlog journal.
+Master: any
+Command: /home/romanshestakov/development/gx/target/release/gx backtest --journal /tmp/gx-demo8/${BORG_RUNDATE:-latest}/ticks.gxlog --out /tmp/gx-demo8/${BORG_RUNDATE:-latest}/backtest.json
+DependsOn: gx/backtest/gen_journal
+Host: any
+Timeout: 60

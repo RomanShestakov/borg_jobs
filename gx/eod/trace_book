@@ -1,0 +1,7 @@
+# gx EOD risk trace generator: writes StreamedWorkUnit JSON shards and emits a borg clone report.
+Master: any
+Command: /home/romanshestakov/development/gx/target/release/gx trace --out-dir /tmp/gx-demo8/${BORG_RUNDATE:-latest}/units
+Flag: -r
+Host: any
+StartAfter: 00:00
+Timeout: 60

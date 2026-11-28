@@ -1,0 +1,6 @@
+# Generates a deterministic .gxlog tick journal for replay and backtesting.
+Master: any
+Command: mkdir -p /tmp/gx-demo8/${BORG_RUNDATE:-latest} && /home/romanshestakov/development/gx/target/release/gx sample-journal --out /tmp/gx-demo8/${BORG_RUNDATE:-latest}/ticks.gxlog
+Host: any
+StartAfter: 00:00
+Timeout: 60

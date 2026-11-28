@@ -1,0 +1,7 @@
+# gx EOD scenario fan-out: expands into gx/eod/eval_shard~<shard_id> across demo8 workers.
+Master: any
+Type: clone
+CloneListSource: PROC<gx/eod/trace_book>
+Command: /home/romanshestakov/development/gx/target/release/gx eval --backend auto --unit %<unit> --out /tmp/gx-demo8/${BORG_RUNDATE:-latest}/results/%<clone>.result.json
+Host: any
+Timeout: 120

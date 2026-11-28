@@ -1,0 +1,6 @@
+# gx EOD risk reducer: merges all scenario shards into risk_cube.json once all clones succeed.
+Master: any
+Command: /home/romanshestakov/development/gx/target/release/gx merge --in-dir /tmp/gx-demo8/${BORG_RUNDATE:-latest}/results --out /tmp/gx-demo8/${BORG_RUNDATE:-latest}/risk_cube.json
+DependsOn: gx/eod/eval_shard
+Host: any
+Timeout: 60
