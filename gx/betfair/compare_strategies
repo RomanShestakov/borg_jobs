@@ -1,0 +1,6 @@
+# Compares all 3 built-in Betfair horse-racing strategies (wom-steam, mean-revert, ltp-drift) side-by-side.
+Master: any
+Command: /home/romanshestakov/development/gx/target/release/gx bf-compare --dir /tmp/gx-demo8/${BORG_RUNDATE:-latest}/betfair_batch --event-type 7 --market-type WIN --country GB,IE --pre-off-secs 600 --force-green-secs 10 --out /tmp/gx-demo8/${BORG_RUNDATE:-latest}/betfair_strategy_comparison.json
+DependsOn: gx/betfair/gen_sample_dir
+Host: any
+Timeout: 120
