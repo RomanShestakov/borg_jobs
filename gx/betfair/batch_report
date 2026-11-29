@@ -1,0 +1,6 @@
+# Runs parallel rayon Betfair Horse Racing (UK/IE WIN) historical directory batch analytics.
+Master: any
+Command: /home/romanshestakov/development/gx/target/release/gx bf-batch --dir /tmp/gx-demo8/${BORG_RUNDATE:-latest}/betfair_batch --event-type 7 --market-type WIN --country GB,IE --pre-off-secs 600 --force-green-secs 10 --wom-threshold 0.70 --green-ticks 5 --stake 50.0 --latency-ms 80 --commission 0.02 --out /tmp/gx-demo8/${BORG_RUNDATE:-latest}/betfair_batch_report.json
+DependsOn: gx/betfair/gen_sample_dir
+Host: any
+Timeout: 120

@@ -1,0 +1,5 @@
+# Prices correlated Betfair Football markets (Match Odds, O/U 1.5/2.5/3.5, BTTS, Correct Score).
+Master: any
+Command: /home/romanshestakov/development/gx/target/release/gx bf-football --lambda-home 1.55 --lambda-away 1.05 --rho -0.05 --score 1-0 --minutes-remaining 60 --out /tmp/gx-demo8/${BORG_RUNDATE:-latest}/betfair_football.json
+Host: any
+Timeout: 60

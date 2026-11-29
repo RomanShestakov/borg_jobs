@@ -1,0 +1,13 @@
+# Live gx Betfair Shadow-Mode paper-trading service (`Type: service`).
+# Open http://127.0.0.1:8096 once ready. Switch `--mode live` with BETFAIR_APP_KEY & BETFAIR_SESSION_TOKEN for real TLS Stream API.
+Master: any
+Type: service
+Command: /home/romanshestakov/development/gx/target/release/gx bf-shadow --addr 127.0.0.1:8096 --mode sim --market-id 1.229901 --interval-ms 1000 --journal /tmp/gx-demo8/bf_shadow.gxlog
+Host: c5_agent1
+ReadyCommand: curl -fsS http://127.0.0.1:8096/health
+ReadyInterval: 1s
+ReadyTimeout: 20s
+StopGrace: 10s
+RepeatCount: 5
+RepeatInterval: 5s
+LogRoll: 5MB

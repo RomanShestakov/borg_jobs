@@ -1,0 +1,5 @@
+# Generates a 5-market sample Betfair directory for batch analytics.
+Master: any
+Command: /home/romanshestakov/development/gx/target/release/gx bf-sample-dir --out-dir /tmp/gx-demo8/${BORG_RUNDATE:-latest}/betfair_batch --count 5
+Host: any
+Timeout: 60
