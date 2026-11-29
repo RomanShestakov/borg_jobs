@@ -1,0 +1,7 @@
+# Evaluates each (spread_bps, skew_bps) MM parameter combination in parallel across borg workers.
+Master: any
+Type: clone
+CloneListSource: PROC<gx/mm/gen_sweep>
+Command: /home/romanshestakov/development/gx/target/release/gx mm-backtest --ticks %<ticks> --spread-bps %<spread> --skew-bps %<skew> --out /tmp/gx-demo8/${BORG_RUNDATE:-latest}/mm/%<clone>.report.json
+Host: any
+Timeout: 120

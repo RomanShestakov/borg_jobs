@@ -1,0 +1,7 @@
+# Emits a 3x3 (spread_bps x skew_bps) borg clone report for gx-mm parameter sweeps.
+Master: any
+Command: /home/romanshestakov/development/gx/target/release/gx mm-sweep --ticks /tmp/gx-demo8/${BORG_RUNDATE:-latest}/mm/session.jsonl
+Flag: -r
+DependsOn: gx/mm/record_ticks
+Host: any
+Timeout: 60

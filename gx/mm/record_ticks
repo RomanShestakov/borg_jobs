@@ -1,0 +1,6 @@
+# Records a 240-tick two-venue crypto session for gx-mm parameter sweeps.
+Master: any
+Command: mkdir -p /tmp/gx-demo8/${BORG_RUNDATE:-latest}/mm && /home/romanshestakov/development/gx/target/release/gx record --out /tmp/gx-demo8/${BORG_RUNDATE:-latest}/mm/session.jsonl --live-feed sim --ticks 240
+Host: any
+StartAfter: 00:00
+Timeout: 60

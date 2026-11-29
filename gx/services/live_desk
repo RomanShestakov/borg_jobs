@@ -1,0 +1,13 @@
+# Live gx Coinbase-fed BCS Options Blotter supervised by borg (`Type: service`).
+# Open http://127.0.0.1:8090 once ready.
+Master: any
+Type: service
+Command: /home/romanshestakov/development/gx/target/release/gx serve --addr 127.0.0.1:8090 --live-feed coinbase --feed-interval-ms 3000 --journal /tmp/gx-demo8/live_desk.gxlog
+Host: c5_agent1
+ReadyCommand: curl -fsS http://127.0.0.1:8090/health
+ReadyInterval: 1s
+ReadyTimeout: 20s
+StopGrace: 10s
+RepeatCount: 5
+RepeatInterval: 5s
+LogRoll: 5MB
