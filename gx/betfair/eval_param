@@ -1,0 +1,7 @@
+# Evaluates each (wom_threshold, green_ticks) Betfair FIFO queue replay in parallel across borg workers.
+Master: any
+Type: clone
+CloneListSource: PROC<gx/betfair/gen_sweep>
+Command: /home/romanshestakov/development/gx/target/release/gx bf-replay --file %<file> --wom-threshold %<wom> --green-ticks %<ticks> --out /tmp/gx-demo8/${BORG_RUNDATE:-latest}/betfair/%<clone>.report.json
+Host: any
+Timeout: 120

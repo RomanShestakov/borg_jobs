@@ -1,0 +1,7 @@
+# Emits a 3x3 (wom_threshold x green_ticks) borg clone report for Betfair replay sweeps.
+Master: any
+Command: /home/romanshestakov/development/gx/target/release/gx bf-sweep --file /tmp/gx-demo8/${BORG_RUNDATE:-latest}/betfair/market.jsonl
+Flag: -r
+DependsOn: gx/betfair/gen_sample
+Host: any
+Timeout: 60

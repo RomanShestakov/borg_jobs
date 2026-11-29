@@ -1,0 +1,6 @@
+# Generates a Betfair Stream API mcm fixture (swap for a real .bz2 historical file in prod).
+Master: any
+Command: mkdir -p /tmp/gx-demo8/${BORG_RUNDATE:-latest}/betfair && /home/romanshestakov/development/gx/target/release/gx bf-sample --out /tmp/gx-demo8/${BORG_RUNDATE:-latest}/betfair/market.jsonl
+Host: any
+StartAfter: 00:00
+Timeout: 60
