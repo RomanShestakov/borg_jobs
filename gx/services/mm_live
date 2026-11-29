@@ -1,0 +1,13 @@
+# Live gx Coinbase-fed Delta-1 Crypto MM Paper-Trader (`Type: service`).
+# Open http://127.0.0.1:8098 once ready for live quotes, inventory, MtM PnL, and 1s/5s/30s markouts.
+Master: any
+Type: service
+Command: /home/romanshestakov/development/gx/target/release/gx mm-live --addr 127.0.0.1:8098 --live-feed coinbase --interval-ms 1500 --spread-bps 2.0 --skew-bps 4.5 --max-inventory 2.0 --order-size 0.25 --journal /tmp/gx-demo8/mm_live.gxlog
+Host: c5_agent1
+ReadyCommand: curl -fsS http://127.0.0.1:8098/health
+ReadyInterval: 1s
+ReadyTimeout: 20s
+StopGrace: 10s
+RepeatCount: 5
+RepeatInterval: 5s
+LogRoll: 5MB
