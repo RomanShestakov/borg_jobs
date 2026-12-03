@@ -10,3 +10,4 @@ Command: echo "you should never see this"
 Host: any
 FailAfter: 00:00
 StartAfter: 00:00
+Status: Inactive
