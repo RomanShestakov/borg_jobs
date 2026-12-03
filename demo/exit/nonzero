@@ -4,3 +4,4 @@ Master: any
 Command: echo "exiting 7"; exit 7
 Host: any
 StartAfter: 00:00
+Status: Inactive
