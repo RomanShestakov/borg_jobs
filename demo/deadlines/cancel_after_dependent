@@ -5,3 +5,4 @@ Master: any
 Command: echo "released because demo/deadlines/cancel_after_past was cancelled"
 Host: any
 DependsOn: demo/deadlines/cancel_after_past
+Status: Inactive
